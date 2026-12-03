@@ -35,7 +35,7 @@ function renderCell(tool, index, hubUrl) {
  */
 export function renderProfileReadme(model) {
   const { site, tools } = model
-  const hubUrl = safeUrl(site.url) || 'https://west-side-labs.github.io/'
+  const hubUrl = safeUrl(site.url) || 'https://nwest88.github.io/'
   const featured = tools.filter((t) => t.featured !== false)
 
   const rows = []
@@ -68,6 +68,6 @@ export function renderProfileReadme(model) {
 ${rows.join('\n')}
 </table>
 
-<!-- Generated from west-side-labs.github.io/site/config.json — edit there and run npm run build -->
+<!-- Generated from nwest88/nwest88.github.io/site/config.json — edit there and run npm run build -->
 `
 }

@@ -1,6 +1,6 @@
 # West Side Labs Toolkit Hub
 
-Self-updating static hub for **West Side Labs** (`https://west-side-labs.github.io/`) and single-source generator for the [`nwest88` GitHub profile README](https://github.com/nwest88).
+Self-updating static hub for **West Side Labs** (`https://nwest88.github.io/`) and single-source generator for the [`nwest88` GitHub profile README](https://github.com/nwest88).
 
 Zero runtime dependencies (Node.js 22+ ESM + built-in `node:test`).
 
@@ -34,7 +34,7 @@ npm run build:profile
 
 ## One-time GitHub Pages setup
 
-1. Push this repository to `West-Side-Labs/west-side-labs.github.io` (`main` branch).
+1. Push this repository to `nwest88/nwest88.github.io` (`main` branch).
 2. Open **Settings > Pages > Build and deployment > Source** and select **GitHub Actions**.
 3. Run **Actions > Toolkit site > Run workflow** (or wait for the hourly cron).
 
