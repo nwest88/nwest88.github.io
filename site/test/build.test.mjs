@@ -3,6 +3,7 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
 import test from 'node:test'
+import { fileURLToPath } from 'node:url'
 import { build } from '../build.mjs'
 
 function makeFakeGitHub() {
@@ -106,10 +107,11 @@ test('build emits deterministic contentHash, index.html, 404.html, build.json, a
 })
 
 test('build refuses unsafe output path pointing to repo root', async () => {
+  const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
   await assert.rejects(
     () =>
       build({
-        out: path.resolve('C:\\projects\\west-side-labs.github.io'),
+        out: repoRoot,
         config: { site: { title: 'X' }, sources: [{ owner: 'West-Side-Labs', type: 'org' }] },
         github: makeFakeGitHub(),
         log: () => {},
