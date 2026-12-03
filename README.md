@@ -36,7 +36,7 @@ npm run build:profile
 
 1. Push this repository to `nwest88/nwest88.github.io` (`main` branch).
 2. Open **Settings > Pages > Build and deployment > Source** and select **GitHub Actions**.
-3. Run **Actions > Toolkit site > Run workflow** (or wait for the hourly cron).
+3. Run **Actions > Toolkit site > Run workflow** (or wait for the daily cron).
 
 ## Credits
 

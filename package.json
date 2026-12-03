@@ -2,7 +2,7 @@
   "name": "west-side-labs-hub",
   "version": "1.0.0",
   "private": true,
-  "description": "West Side Labs project hub and single-source nwest88 profile README generator, rebuilt from GitHub every hour.",
+  "description": "West Side Labs project hub and single-source nwest88 profile README generator, rebuilt from GitHub daily.",
   "license": "MIT",
   "type": "module",
   "scripts": {
