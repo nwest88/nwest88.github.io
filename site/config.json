@@ -1,0 +1,98 @@
+{
+  "site": {
+    "title": "West Side Labs",
+    "subtitle": "AI agents, Dynamics 365 utilities, and developer tools by Nic West.",
+    "author": "Nic West",
+    "githubProfile": "https://github.com/nwest88",
+    "orgUrl": "https://github.com/West-Side-Labs",
+    "linkedinUrl": "https://www.linkedin.com/in/nicalauswest",
+    "url": "https://west-side-labs.github.io/",
+    "disclaimer": "Personal lab and open-source tools by Nic West (West Side Labs). Independent work; not affiliated with or endorsed by Microsoft."
+  },
+  "sources": [
+    { "owner": "West-Side-Labs", "type": "org" },
+    { "owner": "nwest88", "type": "user" }
+  ],
+  "exclude": [
+    "nwest88/Learning",
+    "nwest88/udemy_c-sharp-beginner"
+  ],
+  "order": [
+    "curated/ai-os",
+    "West-Side-Labs/omi",
+    "nwest88/openrig",
+    "curated/power-platform-toolkit",
+    "nwest88/ERD-Generator",
+    "nwest88/EliteSquares",
+    "nwest88/baseball-squares-app"
+  ],
+  "tools": {
+    "curated/ai-os": {
+      "source": "curated",
+      "visibility": "private",
+      "name": "AI-OS",
+      "category": "AI & Agents",
+      "icon": "cpu",
+      "tagline": "Personal AI operating system built on the MAPS framework — durable memory, autonomous agents, scheduled pulses, and ambient screen context.",
+      "tags": ["Python", "MCP", "MAPS"],
+      "status": "Private Lab",
+      "featured": true
+    },
+    "West-Side-Labs/omi": {
+      "name": "Omi",
+      "category": "AI & Agents",
+      "icon": "sparkles",
+      "tagline": "Ambient AI companion that captures screen and conversation context and turns it into actionable memory and next steps.",
+      "tags": ["AI", "Ambient", "Context"],
+      "bookmarklet": false,
+      "featured": true
+    },
+    "nwest88/openrig": {
+      "name": "OpenRig",
+      "category": "AI & Agents",
+      "icon": "network",
+      "tagline": "Build persistent multi-agent networks across Claude Code, Codex, and Pi with explicit roles, shared context, and owned deliverables.",
+      "tags": ["Multi-Agent", "Orchestration"],
+      "bookmarklet": false,
+      "featured": true
+    },
+    "curated/power-platform-toolkit": {
+      "source": "curated",
+      "visibility": "private",
+      "name": "Power Platform Delivery Kit",
+      "category": "Dynamics 365 & Power Platform",
+      "icon": "layers",
+      "tagline": "Enterprise Dataverse & Power Platform tooling — solution layer auditing, dependency scanning, ERD extraction, and maker velocity telemetry.",
+      "tags": ["Dataverse", "PowerShell", "TypeScript"],
+      "status": "Private Lab",
+      "featured": true
+    },
+    "nwest88/ERD-Generator": {
+      "name": "Enterprise ERD Generator",
+      "category": "Architecture",
+      "icon": "diagram",
+      "tagline": "Proof-of-concept tool for generating clean entity-relationship diagrams across heterogeneous enterprise data sources.",
+      "tags": ["TypeScript", "Architecture"],
+      "bookmarklet": false,
+      "featured": true
+    },
+    "nwest88/EliteSquares": {
+      "name": "Elite Squares",
+      "category": "Experiments",
+      "icon": "grid",
+      "tagline": "Interactive sports squares web app prototyped with TypeScript for live game-day boards.",
+      "tags": ["TypeScript", "Web App"],
+      "bookmarklet": false,
+      "featured": true
+    },
+    "nwest88/baseball-squares-app": {
+      "name": "Baseball Squares",
+      "category": "Experiments",
+      "icon": "grid",
+      "tagline": "Lightweight JavaScript squares board for baseball game pools.",
+      "tags": ["JavaScript", "Web App"],
+      "bookmarklet": false,
+      "featured": false
+    }
+  }
+}
