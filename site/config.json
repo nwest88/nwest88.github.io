@@ -15,14 +15,16 @@
   ],
   "exclude": [
     "nwest88/Learning",
-    "nwest88/udemy_c-sharp-beginner"
+    "nwest88/udemy_c-sharp-beginner",
+    "nwest88/openrig",
+    "nwest88/ERD-Generator",
+    "nwest88/WestCustomWorkflowSolutions",
+    "nwest88/WestWorkflowTools"
   ],
   "order": [
     "curated/ai-os",
     "West-Side-Labs/omi",
-    "nwest88/openrig",
     "curated/power-platform-toolkit",
-    "nwest88/ERD-Generator",
     "nwest88/EliteSquares",
     "nwest88/baseball-squares-app"
   ],
@@ -47,15 +49,6 @@
       "bookmarklet": false,
       "featured": true
     },
-    "nwest88/openrig": {
-      "name": "OpenRig",
-      "category": "AI & Agents",
-      "icon": "network",
-      "tagline": "Build persistent multi-agent networks across Claude Code, Codex, and Pi with explicit roles, shared context, and owned deliverables.",
-      "tags": ["Multi-Agent", "Orchestration"],
-      "bookmarklet": false,
-      "featured": true
-    },
     "curated/power-platform-toolkit": {
       "source": "curated",
       "visibility": "private",
@@ -65,15 +58,6 @@
       "tagline": "Enterprise Dataverse & Power Platform tooling — solution layer auditing, dependency scanning, ERD extraction, and maker velocity telemetry.",
       "tags": ["Dataverse", "PowerShell", "TypeScript"],
       "status": "Private Lab",
-      "featured": true
-    },
-    "nwest88/ERD-Generator": {
-      "name": "Enterprise ERD Generator",
-      "category": "Architecture",
-      "icon": "diagram",
-      "tagline": "Proof-of-concept tool for generating clean entity-relationship diagrams across heterogeneous enterprise data sources.",
-      "tags": ["TypeScript", "Architecture"],
-      "bookmarklet": false,
       "featured": true
     },
     "nwest88/EliteSquares": {
